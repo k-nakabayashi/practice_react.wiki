@@ -1,0 +1,17 @@
+
+Tsについて
+https://typescriptbook.jp/reference/type-reuse/keyof-type-operator
+
+RESASのAPIについて
+
+西暦ごとに、総人口を取得する
+
+「都道府県一覧を取得する」: prefCodeを取得する
+
+・https://opendata.resas-portal.go.jp/docs/api/v1/prefectures.html
+
+「出生数・死亡数／転入数・転出数」: prefCodeを指定して、指定の都道府県の総人口数を取得する
+・https://opendata.resas-portal.go.jp/docs/api/v1/population/sum/estimate.html
+
+参考
+https://github.com/alan2207/bulletproof-react
